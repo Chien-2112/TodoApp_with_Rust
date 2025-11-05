@@ -1,0 +1,20 @@
+{
+  "name": "todoapp_rust",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/Chien-2112/TodoApp_with_Rust#readme",
+  "bugs": {
+    "url": "https://github.com/Chien-2112/TodoApp_with_Rust/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Chien-2112/TodoApp_with_Rust.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
